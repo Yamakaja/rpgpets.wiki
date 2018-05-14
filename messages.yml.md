@@ -1,12 +1,6 @@
 The contents of the `messages.yml` config file:
 
 ```yml
-##############################################
-#                                            #
-#              RPGPets Messages              #
-#                                            #
-##############################################
-
 # The prefix to use for messages from RPGPets, insert with {prefix}
 prefix: "&8[&bRPGPets&8] "
 
