@@ -23,7 +23,7 @@ command:
   noperm: "&4You don't have permission to use this command!"
   syntax: "&cCorrect syntax: {0}"                              # Usage
   help:
-    hint: "&bSee &6/rpgpets help&b for a list of commands"
+    hint: "&bSee &6/rpgpets help&b for a list of commands"     # Shown when /rpgpets is executed with invalid arguments
     description: "Shows this message"
     subcommands: "&bAvailable subcommands:"
     subcommand: "&e - &6{0}: &f{1}"                            # 0: Subcommand, 1: Description
@@ -31,7 +31,7 @@ command:
     description: "Gives player RPGPets items"
     syntax: "/rpgpets give <player> <<food/egg> [amount] | pet [type]>"
     targetnotfound: "&cInvalid player!"
-    everyone: "all online players"
+    everyone: "all online players"                             # When the player argument is "@a"
     unknown: "&cUnknown item requested!"
     success: "&aSuccessfully gave {0}x {1}&a to {2}!"          # 0: Amount, 1: of, 2: to
     pettype: "&cInvalid pet type!"
